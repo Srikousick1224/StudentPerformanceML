@@ -1,0 +1,59 @@
+{
+  "typical": {
+    "age": 20.0,
+    "previous_gpa": 7.05,
+    "past_failures": 0.0,
+    "attendance_pct": 77.3,
+    "internal_marks": 31.6,
+    "assignments_completed_pct": 75.75,
+    "study_hours_per_week": 11.6,
+    "sleep_hours": 7.0,
+    "travel_time_min": 37.0,
+    "gender": "Male",
+    "residence": "Urban",
+    "parental_education": "School",
+    "family_income": "Medium",
+    "internet_access": "Yes",
+    "extracurricular": "No",
+    "part_time_job": "No",
+    "tutoring": "No"
+  },
+  "ranges": {
+    "age": [
+      17.0,
+      23.0
+    ],
+    "previous_gpa": [
+      3.0,
+      10.0
+    ],
+    "past_failures": [
+      0.0,
+      3.0
+    ],
+    "attendance_pct": [
+      40.4,
+      100.0
+    ],
+    "internal_marks": [
+      16.9,
+      40.0
+    ],
+    "assignments_completed_pct": [
+      26.4,
+      100.0
+    ],
+    "study_hours_per_week": [
+      0.0,
+      45.0
+    ],
+    "sleep_hours": [
+      3.5,
+      10.0
+    ],
+    "travel_time_min": [
+      5.0,
+      93.0
+    ]
+  }
+}

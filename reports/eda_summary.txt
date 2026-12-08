@@ -1,0 +1,52 @@
+Rows: 2000, Columns: 20
+
+Missing values per column:
+parental_education      40
+attendance_pct          40
+study_hours_per_week    40
+sleep_hours             40
+
+Final score summary:
+count    2000.00
+mean       66.83
+std        11.07
+min        22.90
+25%        59.78
+50%        67.10
+75%        74.80
+max       100.00
+
+Performance category counts:
+performance_category
+At Risk       141
+Average      1064
+Good          703
+Excellent      92
+
+Correlation of numeric features with final score:
+internal_marks               0.766
+previous_gpa                 0.762
+study_hours_per_week         0.518
+attendance_pct               0.477
+assignments_completed_pct    0.241
+sleep_hours                  0.072
+age                         -0.016
+travel_time_min             -0.052
+past_failures               -0.384
+
+Average score by group:
+  gender: Female=67.1, Male=66.6
+  residence: Rural=65.8, Urban=67.5
+  parental_education: Graduate=67.1, None=64.8, Postgraduate=69.1, School=66.3
+  family_income: High=68.0, Low=66.0, Medium=66.9
+  internet_access: No=64.3, Yes=67.3
+  extracurricular: No=67.0, Yes=66.7
+  part_time_job: No=67.5, Yes=64.2
+  tutoring: No=66.3, Yes=68.1
+
+At-Risk % by attendance band:
+band
+<60%      22.9
+60–75%    10.9
+75–90%     2.9
+90%+       1.4

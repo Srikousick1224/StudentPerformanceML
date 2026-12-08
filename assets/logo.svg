@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#4F46E5"/>
+  <path d="M10 22 L22 15 L34 22 L22 29 Z" fill="#FFFFFF"/>
+  <path d="M15 25 V31 C15 33.5 29 33.5 29 31 V25 L22 29 Z" fill="#C7D2FE"/>
+  <rect x="32.5" y="22" width="1.6" height="9" fill="#FFFFFF"/>
+  <text x="52" y="22" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">EduPredict</text>
+  <text x="52" y="39" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#64748B">Student achievement AI</text>
+</svg>

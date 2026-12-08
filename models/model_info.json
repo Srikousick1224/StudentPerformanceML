@@ -1,0 +1,27 @@
+{
+  "trained_at": "2026-11-26 09:33",
+  "dataset_rows": 2000,
+  "train_size": 1600,
+  "test_size": 400,
+  "cv_folds": 5,
+  "best_regressor": "Ridge Regression",
+  "best_regressor_params": "{\"alpha\": 10}",
+  "best_regressor_cv_r2": 0.8574,
+  "best_regressor_r2": 0.863,
+  "best_regressor_mae": 3.284,
+  "best_regressor_rmse": 4.127,
+  "best_classifier": "Logistic Regression",
+  "best_classifier_params": "{\"C\": 10, \"class_weight\": \"balanced\"}",
+  "best_classifier_cv_f1_macro": 0.6854,
+  "best_classifier_accuracy": 0.725,
+  "best_classifier_f1": 0.7329,
+  "best_classifier_f1_macro": 0.6737,
+  "best_classifier_at_risk_recall": 0.9643,
+  "top_features": [
+    "previous_gpa",
+    "internal_marks",
+    "study_hours_per_week",
+    "past_failures",
+    "attendance_pct"
+  ]
+}
